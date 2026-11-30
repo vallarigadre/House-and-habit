@@ -2,7 +2,6 @@
 title: "Christmas Tree Charcuterie Board: a festive holiday grazing board"
 subtitle: "How to build a tree-shaped board with a salami garland, cheese star ornaments and rosemary, plus a wreath variation, a shopping list and gluten-free swaps."
 date: 2026-11-30
-draft: true
 category: Hosting
 description: "Christmas tree charcuterie board: a shopping list, step-by-step build, a wreath variation and gluten-free swaps for an easy Christmas appetizer board."
 tags: [Christmas tree charcuterie board, Christmas appetizers, holiday grazing board, Christmas charcuterie, charcuterie wreath, holiday hosting, easy Christmas appetizer, gluten free charcuterie]
@@ -33,13 +32,13 @@ A few reasons it earns its place on the table:
 
 You do not need a lot, but a few pieces make the build faster and the result tidier.
 
-**The board.** Choose a long, rectangular board so the tree has room to stand tall with a trunk at the bottom. The [large wooden charcuterie board with handles](https://www.amazon.com/dp/B0DDXT2SS1?tag=creativedi03c-20) is a long format that suits a tree shape, and the handles make it easy to carry to the table without disturbing a single salami slice.
+**The board.** Choose a long, rectangular board so the tree has room to stand tall with a trunk at the bottom. The [large wooden charcuterie board with handles](https://link.amazon/B0dqUwLUE) is a long format that suits a tree shape, and the handles make it easy to carry to the table without disturbing a single salami slice.
 
-**The star cutters.** Small cheese stars are the ornaments, and one larger star is the topper. A [stainless steel star cutter set](https://www.amazon.com/dp/B0DPG4GX5R?tag=creativedi03c-20) in graduated sizes gives you both. Press them into thin slices of a firm cheese, such as provolone or a mild white cheddar.
+**The star cutters.** Small cheese stars are the ornaments, and one larger star is the topper. A [stainless steel star cutter set](https://link.amazon/B027EQBWx) in graduated sizes gives you both. Press them into thin slices of a firm cheese, such as provolone or a mild white cheddar.
 
-**The knives and small bowls.** Set out a few cheese knives so guests are not hacking at your tree with a butter knife. A [cheese knife set with wooden handles](https://www.amazon.com/dp/B0CDM6H8L5?tag=creativedi03c-20) covers soft and hard cheeses, and a few [mini ramekins](https://www.amazon.com/dp/B0DPZN3DMV?tag=creativedi03c-20) hold honey, mustard or fig jam next to the board rather than on it.
+**The knives and small bowls.** Set out a few cheese knives so guests are not hacking at your tree with a butter knife. A [cheese knife set with wooden handles](https://link.amazon/B0fpXQlPt) covers soft and hard cheeses, and a few [mini ramekins](https://link.amazon/B0bOfc65a) hold honey, mustard or fig jam next to the board rather than on it.
 
-**The finishing touches.** [Gold pearl cocktail picks](https://www.amazon.com/dp/B0BJ2Q7H53?tag=creativedi03c-20) are handy for olives and cubed cheese on the edges, and a stack of [linen cocktail napkins](https://www.amazon.com/dp/B0CFJXNZJC?tag=creativedi03c-20) keeps the table looking pulled together.
+**The finishing touches.** [Gold pearl cocktail picks](https://link.amazon/B0fPfon8A) are handy for olives and cubed cheese on the edges, and a stack of [linen cocktail napkins](https://link.amazon/B0f4lAG5U) keeps the table looking pulled together.
 
 ![A long wooden board prepped for a Christmas tree charcuterie board, with star cheese cutters, cheese knives, small ramekins of jam and honey, rosemary sprigs and linen cocktail napkins arranged around it](/images/christmas-tree-charcuterie-board-2.jpg)
 
@@ -90,7 +89,7 @@ The secret is working from the outside in, and from the base to the point. Put t
 
 ## A wreath board variation for a round platter
 
-If you prefer a round shape, the same ingredients make a wreath. A round marble and wood board, like the [12 inch marble cheese board with an acacia wood serving board](https://www.amazon.com/dp/B0BHRZV5T2?tag=creativedi03c-20), is a pretty base.
+If you prefer a round shape, the same ingredients make a wreath. A round marble and wood board, like the [12 inch marble cheese board with an acacia wood serving board](https://link.amazon/B03LkHHN), is a pretty base.
 
 1. Set a small bowl in the center of the board. This keeps the middle open for a dip or honey.
 2. Lay rosemary sprigs around the bowl in a circle, overlapping them so they look full.
@@ -104,7 +103,7 @@ A wreath is also an easy way to make a second board when the first one is empty.
 
 Special diets matter more than ever at holiday tables, and a grazing board is one of the easiest foods to make inclusive.
 
-- **Gluten-free:** Skip the pretzel trunk and use a rosemary sprig or a small stack of gluten-free crackers instead. A box of [gluten free rosemary and sea salt almond flour crackers](https://www.amazon.com/dp/B071JP29SQ?tag=creativedi03c-20) gives everyone something crunchy to scoop with. Check labels on cured meats too, since some contain added ingredients.
+- **Gluten-free:** Skip the pretzel trunk and use a rosemary sprig or a small stack of gluten-free crackers instead. A box of [gluten free rosemary and sea salt almond flour crackers](https://link.amazon/B0aIwbxG2) gives everyone something crunchy to scoop with. Check labels on cured meats too, since some contain added ingredients.
 - **Vegetarian:** Replace the salami garland with a ribbon of roasted red pepper strips, sun-dried tomatoes or marinated artichoke hearts, and add extra cheese and olives. It still reads as a garland.
 - **Make ahead:** Slice cheese and cut the stars the day before and store them airtight. Wash and dry the grapes, and keep the rosemary wrapped in a damp paper towel. Build the board shortly before guests arrive so nothing dries out.
 - **Keeping it fresh:** Keep a second tray of cheese and meat in the fridge and refill in small batches. A tree that looks good at the start of the party looks good at the end.
@@ -121,15 +120,15 @@ If you want this look on your own table, these are from the House & Habit shop.
 
 ## Shop the edit
 
-- [Large wooden charcuterie board with handles](https://www.amazon.com/dp/B0DDXT2SS1?tag=creativedi03c-20)
-- [12 inch marble cheese board with acacia wood serving board](https://www.amazon.com/dp/B0BHRZV5T2?tag=creativedi03c-20)
-- [Stainless steel star cutter set, 5 pieces](https://www.amazon.com/dp/B0DPG4GX5R?tag=creativedi03c-20)
-- [Cheese knife set with wooden handles, 10 pieces](https://www.amazon.com/dp/B0CDM6H8L5?tag=creativedi03c-20)
-- [Charcuterie accessories set with knives, bowls and markers](https://www.amazon.com/dp/B0CZLNQQNX?tag=creativedi03c-20)
-- [Mini ceramic ramekins, 1.5 oz, set of 6](https://www.amazon.com/dp/B0DPZN3DMV?tag=creativedi03c-20)
-- [Gluten free rosemary and sea salt almond flour crackers](https://www.amazon.com/dp/B071JP29SQ?tag=creativedi03c-20)
-- [Gold pearl cocktail picks](https://www.amazon.com/dp/B0BJ2Q7H53?tag=creativedi03c-20)
-- [Linen cocktail napkins, white, set of 12](https://www.amazon.com/dp/B0CFJXNZJC?tag=creativedi03c-20)
+- [Large wooden charcuterie board with handles](https://link.amazon/B0dqUwLUE)
+- [12 inch marble cheese board with acacia wood serving board](https://link.amazon/B03LkHHN)
+- [Stainless steel star cutter set, 5 pieces](https://link.amazon/B027EQBWx)
+- [Cheese knife set with wooden handles, 10 pieces](https://link.amazon/B0fpXQlPt)
+- [Charcuterie accessories set with knives, bowls and markers](https://link.amazon/B0fuDYJih)
+- [Mini ceramic ramekins, 1.5 oz, set of 6](https://link.amazon/B0bOfc65a)
+- [Gluten free rosemary and sea salt almond flour crackers](https://link.amazon/B0aIwbxG2)
+- [Gold pearl cocktail picks](https://link.amazon/B0fPfon8A)
+- [Linen cocktail napkins, white, set of 12](https://link.amazon/B0f4lAG5U)
 
 ## One last thing
 
