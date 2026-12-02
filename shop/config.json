@@ -1,0 +1,41 @@
+{
+  "offer": {
+    "label": "Any 2 tea towels, save $4",
+    "collection": "tea-towels",
+    "minQty": 2,
+    "amount": 4
+  },
+  "strip": "Free US shipping on every order · Made to order in the USA",
+  "intro": "Hand-painted designs by Vallari, printed to order in the USA and shipped free anywhere in the US. Gift sets, table linens, tea towels, mugs, pillows and throws.",
+  "shipping": "We ship to US addresses only. Each piece is printed to order: it goes to print in 1 to 2 working days and most orders arrive in 5 to 10 days.",
+  "promises": [
+    "Free shipping anywhere in the US",
+    "Printed to order in the USA in 1 to 2 working days",
+    "Questions about an order? We reply within 2 working days"
+  ],
+  "featured": "holiday-gift-shop",
+  "stories": [
+    "pink-pine",
+    "fireside-plaid",
+    "holly-gingham",
+    "gingerbread-bakery",
+    "cocoa-season",
+    "feather-tree",
+    "winter-cabin"
+  ],
+  "types": [
+    "tea-towels",
+    "the-table",
+    "mugs",
+    "cozy-living",
+    "baking",
+    "gifts"
+  ],
+  "navCollections": [
+    "holiday-gift-shop",
+    "tea-towels",
+    "the-table",
+    "mugs",
+    "cozy-living"
+  ]
+}

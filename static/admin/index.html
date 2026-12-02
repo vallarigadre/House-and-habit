@@ -145,6 +145,11 @@ td a { color: inherit; }
     </div>
   </div>
   <div class="card" style="margin-top:16px">
+    <h2>Shop orders</h2>
+    <p class="sub" style="margin:0 0 8px">Paid orders from the shop. Place each one in Printify by hand, with the same name and address.</p>
+    <div id="orders" class="empty">Loading…</div>
+  </div>
+  <div class="card" style="margin-top:16px">
     <h2>Messages from the contact page</h2>
     <div id="msgs" class="empty">Loading…</div>
   </div>
@@ -182,7 +187,7 @@ td a { color: inherit; }
         $("login").hidden = true; $("app").hidden = false;
         var when = new Date().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
         $("status").textContent = "Updated " + when + "." + (d.partial ? " Very busy hour: some of the latest events will appear on the next refresh." : "");
-        fillPostFilter(); render(); loadMessages(key);
+        fillPostFilter(); render(); loadMessages(key); loadOrders(key);
       })
       .catch(function (e) {
         if (e.message === "login") showLogin("That password didn't work.");
@@ -199,6 +204,25 @@ td a { color: inherit; }
         return '<div style="border-bottom:1px solid var(--line);padding:10px 0"><b>' + esc(x.name || "No name") + '</b> <a href="mailto:' + esc(x.email) + '">' + esc(x.email) + '</a><span class="sub">' + esc(x.topic) + " · " + when + '</span><p style="margin:6px 0 0;white-space:pre-wrap">' + esc(x.message) + "</p></div>";
       }).join("") : "No messages yet.";
     }).catch(function () { $("msgs").textContent = "Couldn't load messages."; });
+  }
+
+  function loadOrders(key) {
+    fetch("/api/paypal/capture", { headers: { "x-key": key }, cache: "no-store" }).then(function (r) { return r.ok ? r.json() : { orders: [] }; }).then(function (d) {
+      var o = d.orders || [];
+      $("orders").className = o.length ? "" : "empty";
+      $("orders").innerHTML = o.length ? o.map(function (x) {
+        var when = new Date(x.captured || x.created).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
+        var a = {}; try { a = JSON.parse(x.ship || "{}"); } catch (e) {}
+        var addr = [a.address_line_1, a.address_line_2, a.admin_area_2, a.admin_area_1, a.postal_code, a.country_code].filter(Boolean).join(", ");
+        var lines = []; try { lines = JSON.parse(x.lines || "[]"); } catch (e) {}
+        return '<div style="border-bottom:1px solid var(--line);padding:10px 0"><b>$' + esc(x.total) + '</b> · ' + esc(x.status) + ' · ' + when +
+          '<span class="sub">PayPal ' + esc(x.id) + (Number(x.discount) ? " · discount $" + esc(x.discount) : "") + '</span>' +
+          '<p style="margin:6px 0 0"><b>' + esc(x.name || "") + '</b> <a href="mailto:' + esc(x.email) + '">' + esc(x.email || "") + '</a><br>' + esc(addr) + '</p>' +
+          '<ul style="margin:6px 0 0;padding-left:18px">' + lines.map(function (l) {
+            return "<li>" + l.qty + " × " + esc(l.title) + (l.variantTitle ? " (" + esc(l.variantTitle) + ")" : "") + (l.personalization ? " · <b>Name: " + esc(l.personalization) + "</b>" : "") + " · $" + esc(l.price) + "</li>";
+          }).join("") + "</ul></div>";
+      }).join("") : "No orders yet.";
+    }).catch(function () { $("orders").textContent = "Couldn't load orders."; });
   }
 
   function dayList() {

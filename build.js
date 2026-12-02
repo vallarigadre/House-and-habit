@@ -91,11 +91,14 @@ function inlinePhotos(html) {
 
 
 // ---------- own shop (House & Habit Home) ----------
-const shopUrl = (p, place) => `${shop.url}/${p}?utm_source=houseandhabit.blog&utm_medium=blog&utm_campaign=${place}`;
+// The shop now lives on this site at /shop/ (moved off Shopify in Dec 2026). "place" is kept for the call sites.
+const shopUrl = (p, place) => `/shop/${p}/`;
 const shopProduct = (h) => shop && shop.products.find((p) => p.handle === h);
 function shopCard(p, place) {
-  return `<a class="ownshop__item" href="${esc(shopUrl("products/" + p.handle, place))}" target="_blank" rel="noopener">
-    <img src="${esc(p.image)}&width=600" alt="${esc(p.title)}" loading="lazy" width="600" height="600">
+  const local = `/shop-img/${p.handle}/1-600.jpg`;
+  const src = fs.existsSync(path.join(ROOT, "static", local)) ? local : `${p.image}&width=600`;
+  return `<a class="ownshop__item" href="${esc(shopUrl("products/" + p.handle, place))}">
+    <img src="${esc(src)}" alt="${esc(p.title)}" loading="lazy" width="600" height="600">
     <span class="ownshop__title">${esc(p.title)}</span>
     <span class="ownshop__price">$${esc(p.price)}</span>
   </a>`;
@@ -466,22 +469,15 @@ ${newsletter}`;
 }
 
 
+let SHOP_URLS = [];
 function shopPage() {
-  if (!shop) return;
-  const section = (c, list) => `<section class="ownshop-col" id="${esc(c.handle)}" aria-labelledby="h-${esc(c.handle)}">
-    <div class="ownshop-col__head"><h2 id="h-${esc(c.handle)}">${esc(c.name)}</h2>${c.blurb ? `<p>${esc(c.blurb)}</p>` : ""}
-    <a class="ownshop-col__all" href="${esc(shopUrl("collections/" + c.handle, "shop-page"))}" target="_blank" rel="noopener">Shop the collection</a></div>
-    <div class="ownshop__grid ownshop__grid--4">${list.map((p) => shopCard(p, "shop-page")).join("")}</div>
-  </section>`;
-  const cols = shop.collections.map((c) => [c, shop.products.filter((p) => p.collection === c.handle)]).filter(([, l]) => l.length);
-  const body = `<section class="wrap shop-page">
-  <header class="post__head"><h1>The House &amp; Habit shop</h1>
-  <p class="post__dek">Our own Christmas linens, mugs, pillows and throws, drawn as little stories and made to match the tables and rooms on this blog. ${esc(shop.note)}</p>
-  <p class="shop-page__types">${shop.types.map((t) => `<a href="${esc(shopUrl("collections/" + t.handle, "shop-page"))}" target="_blank" rel="noopener">${esc(t.name)}</a>`).join("")}</p></header>
-  ${cols.map(([c, l]) => section(c, l)).join("")}
-  <p class="shop-page__foot"><a class="button" href="${esc(shopUrl("collections/all", "shop-page"))}" target="_blank" rel="noopener">Visit the full shop</a></p>
-</section>`;
-  write("shop/index.html", layout({ title: "Shop our collections", description: "House & Habit Home: Christmas table linens, tea towels, mugs, pillows and sherpa throws in our own hand-drawn designs. Free US shipping.", path: "/shop/", body }));
+  if (!fs.existsSync(path.join(ROOT, "shop/catalog.json"))) return;
+  const built = require("./shop-build.js")({ ROOT, write, layout, esc, SITE_URL });
+  SHOP_URLS = built.urls;
+  // Public catalog for the checkout functions (prices are always read from here, never from the browser).
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "shop/catalog.json"), "utf8"));
+  const config = JSON.parse(fs.readFileSync(path.join(ROOT, "shop/config.json"), "utf8"));
+  write("shop/data.json", JSON.stringify({ config: { offer: config.offer }, products: catalog.products.map((p) => ({ handle: p.handle, title: p.title, personalize: p.personalize, collections: p.collections, variants: p.variants.map((v) => ({ id: v.id, title: v.title, price: v.price })) })) }));
 }
 
 function staticPages(pages) {
@@ -502,7 +498,7 @@ function feeds(posts, pages) {
   const urls = [
     ...["/", "/archive/", ...site.sections.map((s) => `/${s.slug}/`)].map((u) => ({ u, lastmod: latest })),
     ...pages.map((p) => ({ u: `/${p.slug}/` })),
-    ...(shop ? [{ u: "/shop/" }] : []),
+    ...SHOP_URLS.map((u) => ({ u })),
     ...posts.map((p) => ({ u: p.url, lastmod: day(p.date), img: p.cover && fs.existsSync(path.join(ROOT, "static", p.cover)) ? SITE_URL + p.cover : "" })),
   ];
   write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">${urls.map(({ u, lastmod, img }) => `<url><loc>${SITE_URL}${u}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ""}${img ? `<image:image><image:loc>${esc(img)}</image:loc></image:image>` : ""}</url>`).join("")}</urlset>`);
