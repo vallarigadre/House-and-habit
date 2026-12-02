@@ -2,7 +2,6 @@
 title: "Christmas Living Room Ideas: cozy setups for the mantel, sofa and coffee table"
 subtitle: "Four recreatable setups, plus lighting, rugs and throws, with quick swaps for any budget."
 date: 2026-12-01
-draft: true
 category: Decor
 description: "Christmas living room ideas you can copy: a garland mantel, a plaid sofa corner, a coffee table tray and a lamp-lit nook, with lighting and budget swaps."
 tags: [Christmas living room, Christmas living room ideas, Christmas mantel decor, Christmas coffee table decor, cozy Christmas decor, Christmas lighting, holiday throw pillows, Christmas decorating]
@@ -29,10 +28,10 @@ So choose a palette of three. This post uses cedar green, deep red and cream, wi
 No mantel? A deep shelf, a console or the top of a bookcase works the same way. The recipe is the same: garland, stockings, a few small trees and a little light.
 
 **What you need**
-- A [9 ft pre-lit cedar garland with warm white LEDs](https://www.amazon.com/dp/B0H8DZ9YFT?tag=creativedi03c-20)
-- A set of [mantel hooks that hold both garland and stockings](https://www.amazon.com/dp/B0DHLVMJN1?tag=creativedi03c-20)
-- [Burgundy velvet stockings with gold tassels](https://www.amazon.com/dp/B0FPQS4M5T?tag=creativedi03c-20)
-- A pack of [frosted bottle brush trees](https://www.amazon.com/dp/B0BLH7WH61?tag=creativedi03c-20) in mixed sizes
+- A [9 ft pre-lit cedar garland with warm white LEDs](https://link.amazon/B08dJT33V)
+- A set of [mantel hooks that hold both garland and stockings](https://link.amazon/B0fZwdGYB)
+- [Burgundy velvet stockings with gold tassels](https://link.amazon/B03QWiSrz)
+- A pack of [frosted bottle brush trees](https://link.amazon/B0aXNnZ2M) in mixed sizes
 
 **How to build it**
 1. Clip the hooks onto the mantel edge, evenly spaced, about a hand width apart.
@@ -48,9 +47,9 @@ No mantel? A deep shelf, a console or the top of a bookcase works the same way. 
 A sofa corner is the easiest place to get a big cozy payoff, because it needs no ladder and nothing is nailed to anything.
 
 **What you need**
-- Two [red and black buffalo plaid pillow covers](https://www.amazon.com/dp/B07FZZVZZ9?tag=creativedi03c-20) in 18 x 18
+- Two [red and black buffalo plaid pillow covers](https://link.amazon/B0fnamZPM) in 18 x 18
 - One solid pillow in cream or oatmeal for balance
-- A [cream faux fur throw](https://www.amazon.com/dp/B0D9VDW7N8?tag=creativedi03c-20)
+- A [cream faux fur throw](https://link.amazon/B0fAHhL72)
 
 **How to build it**
 1. Put the solid cream pillow in the corner, then flank it with the plaid pair, angled slightly in.
@@ -64,7 +63,7 @@ The pattern here is deliberately classic. Plaid is a safe bet that never looks d
 Coffee tables are tricky at Christmas because people still need to put a drink down. A tray solves that: it holds the decor, and the whole thing lifts off when you need the space.
 
 **What you need**
-- A [20 inch wooden ottoman tray with handles](https://www.amazon.com/dp/B0GTV1GVJC?tag=creativedi03c-20)
+- A [20 inch wooden ottoman tray with handles](https://link.amazon/B0ejOinJt)
 - A candle in a jar or glass
 - A small bottle brush tree or two
 - A short stack of two books, in your palette colors
@@ -83,7 +82,7 @@ Coffee tables are tricky at Christmas because people still need to put a drink d
 Pick the chair or sofa end you already love and give it a reason to be the cozy corner. This is the setup that makes people stay put.
 
 **What you need**
-- A [rechargeable cordless table lamp with touch dimming](https://www.amazon.com/dp/B0GV36QVDJ?tag=creativedi03c-20), so you can place it anywhere
+- A [rechargeable cordless table lamp with touch dimming](https://link.amazon/B0gSzQZxS), so you can place it anywhere
 - A throw, folded over the chair arm
 - A stack of two or three favorite books
 - A small tray or side table for a mug
@@ -102,8 +101,8 @@ The easiest upgrade to any Christmas living room is better light, and it costs v
 
 - **Choose warm white.** It looks like candlelight and flatters every color in your palette. Keep multicolor for the kids' room, or for a separate tree if you love it.
 - **Layer three levels.** Lamps at table height, garland and tree lights at mid height, and candles low, on the coffee table or hearth.
-- **Use flameless candles where you cannot watch them.** [Remote-controlled flameless taper candles with a timer](https://www.amazon.com/dp/B0H3WRRNPS?tag=creativedi03c-20) look right on a windowsill or a mantel, and they switch on and off with the rest of your lights.
-- **Add a string of tiny lights.** A [33 ft copper wire fairy light string](https://www.amazon.com/dp/B07GN7F516?tag=creativedi03c-20) is the easiest way to fill a dark corner. Wrap it on the garland, a bookshelf or a branch in a vase.
+- **Use flameless candles where you cannot watch them.** [Remote-controlled flameless taper candles with a timer](https://link.amazon/B078sf9UJ) look right on a windowsill or a mantel, and they switch on and off with the rest of your lights.
+- **Add a string of tiny lights.** A [33 ft copper wire fairy light string](https://link.amazon/B03jKkge3) is the easiest way to fill a dark corner. Wrap it on the garland, a bookshelf or a branch in a vase.
 - **Set timers.** If everything comes on at dusk by itself, the room is always ready, and you never have to think about it.
 
 For more on layering lamps in the dark months, see our guide to [lighting for darker evenings](/posts/lighting-for-darker-evenings/).
@@ -112,7 +111,7 @@ For more on layering lamps in the dark months, see our guide to [lighting for da
 
 ## Rugs and throws: warm underfoot and around you
 
-A rug is the biggest textile in a living room and the quickest way to change its mood. If you do not want a holiday-only rug, go neutral. A [washable neutral area rug](https://www.amazon.com/dp/B0D47H2H3Q?tag=creativedi03c-20) works through all of winter and cleans easily when the cookie crumbs arrive, which they will.
+A rug is the biggest textile in a living room and the quickest way to change its mood. If you do not want a holiday-only rug, go neutral. A [washable neutral area rug](https://link.amazon/B04Jf8di7) works through all of winter and cleans easily when the cookie crumbs arrive, which they will.
 
 - **Size matters.** The front legs of your sofa and chairs should sit on the rug. If yours is too small, move the furniture closer together to bring everything onto it.
 - **Add a rug pad.** It stops slipping and adds cushion underfoot.
@@ -132,17 +131,17 @@ If you want this look on your own sofa, these are from the House & Habit shop.
 
 ## Shop the edit
 
-- [9 ft pre-lit cedar garland with warm white LEDs](https://www.amazon.com/dp/B0H8DZ9YFT?tag=creativedi03c-20)
-- [Mantel stocking and garland hangers](https://www.amazon.com/dp/B0DHLVMJN1?tag=creativedi03c-20)
-- [Burgundy velvet Christmas stockings with gold tassels](https://www.amazon.com/dp/B0FPQS4M5T?tag=creativedi03c-20)
-- [Frosted bottle brush trees, 7 pack](https://www.amazon.com/dp/B0BLH7WH61?tag=creativedi03c-20)
-- [Buffalo plaid Christmas pillow covers, 18 x 18](https://www.amazon.com/dp/B07FZZVZZ9?tag=creativedi03c-20)
-- [Cream faux fur throw blanket](https://www.amazon.com/dp/B0D9VDW7N8?tag=creativedi03c-20)
-- [20 inch wooden ottoman tray with handles](https://www.amazon.com/dp/B0GTV1GVJC?tag=creativedi03c-20)
-- [Rechargeable cordless table lamp with touch dimming](https://www.amazon.com/dp/B0GV36QVDJ?tag=creativedi03c-20)
-- [Flameless LED taper candles with remote and timer](https://www.amazon.com/dp/B0H3WRRNPS?tag=creativedi03c-20)
-- [Copper wire fairy lights, 33 ft, warm white](https://www.amazon.com/dp/B07GN7F516?tag=creativedi03c-20)
-- [Washable neutral area rug, 5 x 7](https://www.amazon.com/dp/B0D47H2H3Q?tag=creativedi03c-20)
+- [9 ft pre-lit cedar garland with warm white LEDs](https://link.amazon/B08dJT33V)
+- [Mantel stocking and garland hangers](https://link.amazon/B0fZwdGYB)
+- [Burgundy velvet Christmas stockings with gold tassels](https://link.amazon/B03QWiSrz)
+- [Frosted bottle brush trees, 7 pack](https://link.amazon/B0aXNnZ2M)
+- [Buffalo plaid Christmas pillow covers, 18 x 18](https://link.amazon/B0fnamZPM)
+- [Cream faux fur throw blanket](https://link.amazon/B0fAHhL72)
+- [20 inch wooden ottoman tray with handles](https://link.amazon/B0ejOinJt)
+- [Rechargeable cordless table lamp with touch dimming](https://link.amazon/B0gSzQZxS)
+- [Flameless LED taper candles with remote and timer](https://link.amazon/B078sf9UJ)
+- [Copper wire fairy lights, 33 ft, warm white](https://link.amazon/B03jKkge3)
+- [Washable neutral area rug, 5 x 7](https://link.amazon/B04Jf8di7)
 
 ## One last thing
 
