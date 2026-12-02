@@ -12,7 +12,9 @@ module.exports = function buildShop({ ROOT, write, layout, esc, SITE_URL }) {
   const JS_VERSION = require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, "static/shop.js"))).digest("hex").slice(0, 10);
   const products = catalog.products;
   const byHandle = Object.fromEntries(products.map((p) => [p.handle, p]));
-  const collections = catalog.collections.map((c) => ({ ...c, items: products.filter((p) => p.collections.includes(c.handle)) })).filter((c) => c.items.length);
+  // Gift sets lead every list they are in; otherwise the catalog order is kept.
+  const rank = (p) => (p.tags.includes("Gift Sets") ? 0 : 1);
+  const collections = catalog.collections.map((c) => ({ ...c, items: products.filter((p) => p.collections.includes(c.handle)).sort((a, b) => rank(a) - rank(b)) })).filter((c) => c.items.length);
   const stories = config.stories.map((h) => collections.find((c) => c.handle === h)).filter(Boolean);
   const types = config.types.map((h) => collections.find((c) => c.handle === h)).filter(Boolean);
 
