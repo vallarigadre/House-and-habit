@@ -18,9 +18,13 @@ module.exports = function buildShop({ ROOT, write, layout, esc, SITE_URL }) {
 
   const money = (n) => "$" + (Math.round(n * 100) / 100).toFixed(2).replace(/\.00$/, "");
   const shortTitle = (t) => t.split(" | ")[0].replace(/, 11oz$/, "");
+  // Photos live in static/shop-img. Until a photo is there, the page falls back to its old Shopify copy.
   const thumb = (src) => src.replace(/\.jpg$/, "-600.jpg");
-  const hasThumb = (src) => fs.existsSync(path.join(ROOT, "static", thumb(src)));
-  const img = (p, i = 0) => p.images[i] ? (hasThumb(p.images[i].src) ? thumb(p.images[i].src) : p.images[i].src) : "";
+  const hasLocal = (src) => fs.existsSync(path.join(ROOT, "static", src));
+  const hasThumb = (src) => hasLocal(thumb(src));
+  const full = (im) => (hasLocal(im.src) ? im.src : im.cdn ? im.cdn + (im.cdn.includes("?") ? "&" : "?") + "width=1400" : im.src);
+  const small = (im) => (hasThumb(im.src) ? thumb(im.src) : hasLocal(im.src) ? im.src : im.cdn ? im.cdn + (im.cdn.includes("?") ? "&" : "?") + "width=600" : im.src);
+  const img = (p, i = 0) => (p.images[i] ? small(p.images[i]) : "");
 
   const card = (p) => `<a class="sh-card" href="/shop/products/${esc(p.handle)}/">
     <span class="sh-card__media"><img src="${esc(img(p))}" alt="${esc(p.images[0] ? p.images[0].alt : p.title)}" loading="lazy" width="600" height="600">${p.images[1] ? `<img class="sh-card__alt" src="${esc(img(p, 1))}" alt="" loading="lazy" width="600" height="600">` : ""}</span>
@@ -76,14 +80,14 @@ module.exports = function buildShop({ ROOT, write, layout, esc, SITE_URL }) {
     const related = (story ? story.items : products).filter((x) => x.handle !== p.handle).slice(0, 4);
     const v0 = p.variants[0];
     const jsonld = {
-      "@context": "https://schema.org", "@type": "Product", name: shortTitle(p.title), image: p.images.map((i) => SITE_URL + i.src),
+      "@context": "https://schema.org", "@type": "Product", name: shortTitle(p.title), image: p.images.map((i) => (hasLocal(i.src) ? SITE_URL + i.src : full(i))),
       description: (p.seoDescription || p.description.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()).slice(0, 300),
       brand: { "@type": "Brand", name: "House & Habit Home" },
       offers: p.variants.map((v) => ({ "@type": "Offer", price: v.price.toFixed(2), priceCurrency: "USD", availability: "https://schema.org/InStock", url: `${SITE_URL}/shop/products/${p.handle}/` })),
     };
     const gallery = `<div class="sh-gallery">
-      <div class="sh-gallery__main"><img src="${esc(p.images[0] ? p.images[0].src : "")}" alt="${esc(p.images[0] ? p.images[0].alt : p.title)}" width="1000" height="1000" fetchpriority="high" data-main></div>
-      ${p.images.length > 1 ? `<div class="sh-gallery__thumbs">${p.images.map((im, i) => `<button type="button" data-src="${esc(im.src)}" data-alt="${esc(im.alt)}"${i === 0 ? ' aria-current="true"' : ""} aria-label="Show photo ${i + 1}"><img src="${esc(hasThumb(im.src) ? thumb(im.src) : im.src)}" alt="" loading="lazy" width="120" height="120"></button>`).join("")}</div>` : ""}
+      <div class="sh-gallery__main"><img src="${esc(p.images[0] ? full(p.images[0]) : "")}" alt="${esc(p.images[0] ? p.images[0].alt : p.title)}" width="1000" height="1000" fetchpriority="high" data-main></div>
+      ${p.images.length > 1 ? `<div class="sh-gallery__thumbs">${p.images.map((im, i) => `<button type="button" data-src="${esc(full(im))}" data-alt="${esc(im.alt)}"${i === 0 ? ' aria-current="true"' : ""} aria-label="Show photo ${i + 1}"><img src="${esc(small(im))}" alt="" loading="lazy" width="120" height="120"></button>`).join("")}</div>` : ""}
     </div>`;
     const variantPick = p.variants.length > 1 ? `<label class="sh-field"><span>${esc(p.options.map((o) => o.name).join(" and ") || "Option")}</span>
       <select name="variant">${p.variants.map((v) => `<option value="${esc(v.id)}" data-price="${v.price}">${esc(v.title.split(" / ").filter((t, i) => p.options.some((o) => o.values.includes(t))).join(", ") || v.title)}</option>`).join("")}</select></label>` : `<input type="hidden" name="variant" value="${esc(v0.id)}">`;
@@ -100,7 +104,7 @@ module.exports = function buildShop({ ROOT, write, layout, esc, SITE_URL }) {
     </form>`;
     write(`shop/products/${p.handle}/index.html`, page({
       title: p.seoTitle || shortTitle(p.title), description: p.seoDescription || `${shortTitle(p.title)} from House & Habit Home. Made to order in the USA with free US shipping.`,
-      path: `/shop/products/${p.handle}/`, image: p.images[0] ? p.images[0].src : "", imageAlt: p.images[0] ? p.images[0].alt : "", type: "product",
+      path: `/shop/products/${p.handle}/`, image: p.images[0] ? full(p.images[0]) : "", imageAlt: p.images[0] ? p.images[0].alt : "", type: "product",
     }, "", `<article class="wrap sh-product">
     ${gallery}
     <div class="sh-info">
