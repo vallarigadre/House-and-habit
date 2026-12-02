@@ -69,6 +69,13 @@ function cleanRawMarkdown(body) {
 function processLinks(html) {
   return html.replace(/<a href="([^"]+)"([^>]*)>/g, (m, href, rest) => {
     let url = href.replace(/&amp;/g, "&");
+    // Old Shopify shop links point at the new shop on this site.
+    const sh = url.match(/^https?:\/\/shop\.houseandhabit\.blog(\/[^?#]*)?/);
+    if (sh) {
+      const p = (sh[1] || "/").replace(/\/+$/, "");
+      let m;
+      url = (m = p.match(/\/products\/([^/]+)$/)) ? `/shop/products/${m[1]}/` : (m = p.match(/^\/collections\/([^/]+)$/)) ? `/shop/collections/${m[1] === "shop-all" ? "all" : m[1]}/` : "/shop/";
+    }
     const isAmazon = /^https?:\/\/(www\.)?(amazon\.com|amzn\.to|a\.co|link\.amazon)\//i.test(url);
     if (isAmazon && /amazon\.com/i.test(url) && site.amazonTag && !/[?&]tag=/.test(url)) {
       url += (url.includes("?") ? "&" : "?") + "tag=" + site.amazonTag;
@@ -93,10 +100,11 @@ function inlinePhotos(html) {
 // ---------- own shop (House & Habit Home) ----------
 // The shop now lives on this site at /shop/ (moved off Shopify in Dec 2026). "place" is kept for the call sites.
 const shopUrl = (p, place) => `/shop/${p}/`;
+const SHOP_HOSTED = new Set(fs.existsSync(path.join(ROOT, "shop/images.json")) ? JSON.parse(fs.readFileSync(path.join(ROOT, "shop/images.json"), "utf8")) : []);
 const shopProduct = (h) => shop && shop.products.find((p) => p.handle === h);
 function shopCard(p, place) {
   const local = `/shop-img/${p.handle}/1-600.jpg`;
-  const src = fs.existsSync(path.join(ROOT, "static", local)) ? local : `${p.image}&width=600`;
+  const src = SHOP_HOSTED.has(`${p.handle}/1`) ? local : `${p.image}&width=600`;
   return `<a class="ownshop__item" href="${esc(shopUrl("products/" + p.handle, place))}">
     <img src="${esc(src)}" alt="${esc(p.title)}" loading="lazy" width="600" height="600">
     <span class="ownshop__title">${esc(p.title)}</span>

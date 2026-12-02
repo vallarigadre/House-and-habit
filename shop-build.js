@@ -20,7 +20,9 @@ module.exports = function buildShop({ ROOT, write, layout, esc, SITE_URL }) {
   const shortTitle = (t) => t.split(" | ")[0].replace(/, 11oz$/, "");
   // Photos live in static/shop-img. Until a photo is there, the page falls back to its old Shopify copy.
   const thumb = (src) => src.replace(/\.jpg$/, "-600.jpg");
-  const hasLocal = (src) => fs.existsSync(path.join(ROOT, "static", src));
+  // shop/images.json lists the photos uploaded to the site's database (served by functions/shop-img).
+  const hosted = new Set(fs.existsSync(path.join(ROOT, "shop/images.json")) ? JSON.parse(fs.readFileSync(path.join(ROOT, "shop/images.json"), "utf8")) : []);
+  const hasLocal = (src) => hosted.has(src.replace(/^\/shop-img\//, "").replace(/\.jpg$/, "").replace(/-600$/, "")) || fs.existsSync(path.join(ROOT, "static", src));
   const hasThumb = (src) => hasLocal(thumb(src));
   const full = (im) => (hasLocal(im.src) ? im.src : im.cdn ? im.cdn + (im.cdn.includes("?") ? "&" : "?") + "width=1400" : im.src);
   const small = (im) => (hasThumb(im.src) ? thumb(im.src) : hasLocal(im.src) ? im.src : im.cdn ? im.cdn + (im.cdn.includes("?") ? "&" : "?") + "width=600" : im.src);
