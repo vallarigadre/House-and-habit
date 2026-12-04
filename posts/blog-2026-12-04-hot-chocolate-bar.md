@@ -1,35 +1,15 @@
-# Editor notes for V
-
-**Title options:** 1. Hot Chocolate Bar: how to set up a cozy Christmas cocoa station. 2. Hot Cocoa Bar Ideas: a simple setup for Christmas. 3. How to Set Up a Hot Chocolate Bar for a Holiday Party
-
-**Meta description:** How to set up a hot chocolate bar: a slow-cooker cocoa base, 8 topping jars, a tiered tray layout, a spiked option, labels and a setup checklist.
-
-**SEO tags:** hot chocolate bar, hot cocoa bar, Christmas cocoa station, holiday hosting, cocoa toppings, tiered tray decor, Christmas party ideas, winter entertaining, slow cooker hot chocolate, DIY cocoa bar
-
-**Pinterest pin title:** Hot Chocolate Bar: how to set up a cozy Christmas cocoa station
-**Pin description:** A hot chocolate bar you can copy: a slow-cooker cocoa base, 8 topping jars, a tiered tray layout, mugs, labels, a spiked option and a setup checklist.
-
-| Product | ASIN | Category | Rate |
-|---|---|---|---|
-| Havawish hot cocoa bar set | B0H86DNMVB | Home | 3% |
-| Vesici 3 tier tray stand | B0H2F3C6HQ | Home | 3% |
-| Jowwcen 6 glass jars | B0HDYZT3NY | Kitchen | 4.5% |
-| Meanplan 1 gallon dispenser | B0H9S1587B | Kitchen | 4.5% |
-| Hushee 4 mugs | B0H6QCH7KM | Kitchen | 4.5% |
-| Zulay milk frother | B09D8T11YS | Kitchen | 4.5% |
-| Ghirardelli double chocolate cocoa | B0DD3D68Y8 | Grocery | 1% |
-| Triple slow cooker buffet server | B0D4YTRZV1 | Kitchen | 4.5% |
-| Mini chalkboard signs | B0BDLNZLQX | Home | 3% |
-| Havawish tartan tray | B0H794JKWL | Home | 3% |
-| Gingham cocktail napkins | B0HFS57MZT | Home | 3% |
-
-Import to Medium only after the post is live on the site, using Medium's import tool so the canonical link points to House & Habit.
-
-Research note: the Amazon listings above were found by searching amazon.com. No trend articles were opened this run.
-
 ---
-
-# Hot Chocolate Bar: how to set up a cozy Christmas cocoa station
+title: "Hot Chocolate Bar: how to set up a cozy Christmas cocoa station"
+subtitle: "A slow-cooker cocoa base, eight topping jars, a tiered tray layout and a setup checklist."
+date: 2026-12-04
+category: Hosting
+description: "How to set up a hot chocolate bar: a slow-cooker cocoa base, 8 topping jars, a tiered tray layout, a spiked option, labels and a setup checklist."
+tags: [hot chocolate bar, hot cocoa bar, Christmas cocoa station, holiday hosting, cocoa toppings, tiered tray decor, Christmas party ideas, winter entertaining, slow cooker hot chocolate, DIY cocoa bar]
+pin_title: "Hot Chocolate Bar: how to set up a cozy Christmas cocoa station"
+pin_description: "A hot chocolate bar you can copy: a slow-cooker cocoa base, 8 topping jars, a tiered tray layout, mugs, labels, a spiked option and a setup checklist."
+cover: "/images/hot-chocolate-bar.jpg"
+cover_alt: "A hot chocolate bar with a tiered tray of topping jars, mugs and a slow cooker of cocoa on a Christmas table"
+---
 
 *This post contains affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.*
 
@@ -47,7 +27,7 @@ The trick is to treat it like a small buffet. One hot base, plenty of toppings, 
 
 A tiered stand does two jobs. It adds height, which makes a small table look generous, and it keeps toppings off the counter so there is room for mugs and the pot.
 
-If you want everything in one box, the [Havawish hot cocoa bar set](https://www.amazon.com/dp/B0H86DNMVB?tag=creativedi03c-20) pairs glass jars with a wooden tier stand. For a more rustic look, the [Vesici galvanized 3 tier tray stand](https://www.amazon.com/dp/B0H2F3C6HQ?tag=creativedi03c-20) holds jars, spoons and small bowls with an old farmhouse feel.
+If you want everything in one box, the [Havawish hot cocoa bar set](https://link.amazon/B0aHp8OZB) pairs glass jars with a wooden tier stand. For a more rustic look, the [Vesici galvanized 3 tier tray stand](https://link.amazon/B0cgBpBzV) holds jars, spoons and small bowls with an old farmhouse feel.
 
 Here is a layout that works on almost any stand:
 
@@ -58,7 +38,7 @@ Here is a layout that works on almost any stand:
 
 ## The cocoa base: make it in the slow cooker
 
-Make the cocoa ahead and keep it hot, so you are not standing at the stove while guests arrive. A slow cooker on the low or warm setting is the easiest way. A small buffet slow cooker such as this [triple slow cooker server](https://www.amazon.com/dp/B0D4YTRZV1?tag=creativedi03c-20) lets you keep three pots going at once: classic, white chocolate and a dairy-free version, for example.
+Make the cocoa ahead and keep it hot, so you are not standing at the stove while guests arrive. A slow cooker on the low or warm setting is the easiest way. A small buffet slow cooker such as this [triple slow cooker server](https://link.amazon/B0dPcAfKn) lets you keep three pots going at once: classic, white chocolate and a dairy-free version, for example.
 
 **Slow cooker hot chocolate (serves about 10)**
 
@@ -76,9 +56,9 @@ Make the cocoa ahead and keep it hot, so you are not standing at the stove while
 4. Stir in the chocolate chips and vanilla until melted and glossy.
 5. Switch to warm and keep it there for the party.
 
-A shortcut is just as good. Stir a box of [Ghirardelli double chocolate hot cocoa](https://www.amazon.com/dp/B0DD3D68Y8?tag=creativedi03c-20) packets into hot milk. If you serve the cocoa from a pitcher instead, a [one gallon hot chocolate dispenser with a wood stand](https://www.amazon.com/dp/B0H9S1587B?tag=creativedi03c-20) makes a lovely centerpiece. Check the product page for heat guidance before you fill it with hot drinks.
+A shortcut is just as good. Stir a box of [Ghirardelli double chocolate hot cocoa](https://link.amazon/B0fOtzcVS) packets into hot milk. If you serve the cocoa from a pitcher instead, a [one gallon hot chocolate dispenser with a wood stand](https://link.amazon/B0hZKFwDE) makes a lovely centerpiece. Check the product page for heat guidance before you fill it with hot drinks.
 
-For a cafe-style cup, keep a [Zulay milk frother wand](https://www.amazon.com/dp/B09D8T11YS?tag=creativedi03c-20) at the end of the table. Guests can whip a little foam on top in seconds.
+For a cafe-style cup, keep a [Zulay milk frother wand](https://link.amazon/B0hZlYHCX) at the end of the table. Guests can whip a little foam on top in seconds.
 
 ## The eight toppings that get used
 
@@ -93,15 +73,15 @@ You do not need twenty. These eight cover almost every taste:
 7. Shaved white chocolate
 8. Cinnamon sticks
 
-Add one fun extra, such as chocolate dipped spoons or pretzel rods, and you are done. For jars, the [Jowwcen set of 6 glass jars with lids](https://www.amazon.com/dp/B0HDYZT3NY?tag=creativedi03c-20) is a good fit, and the lids keep marshmallows fresh if the party runs long.
+Add one fun extra, such as chocolate dipped spoons or pretzel rods, and you are done. For jars, the [Jowwcen set of 6 glass jars with lids](https://link.amazon/B03CmA2AV) is a good fit, and the lids keep marshmallows fresh if the party runs long.
 
 ## Mugs, labels and the little details
 
-Mugs are the part guests actually hold, so give them some charm. A set of [Hushee Christmas hot chocolate mugs](https://www.amazon.com/dp/B0H6QCH7KM?tag=creativedi03c-20) stacks neatly on the table, and you can mix them with your everyday mugs for extra pieces.
+Mugs are the part guests actually hold, so give them some charm. A set of [Hushee Christmas hot chocolate mugs](https://link.amazon/B002RfwnW) stacks neatly on the table, and you can mix them with your everyday mugs for extra pieces.
 
-Labels do more than you would expect. Small [chalkboard signs with iron stands](https://www.amazon.com/dp/B0BDLNZLQX?tag=creativedi03c-20) tell guests what each jar holds, and mark which cocoa is dairy-free or spiked. Add a note card that says "Build your own: cocoa, toppings, spoon, sip."
+Labels do more than you would expect. Small [chalkboard signs with iron stands](https://link.amazon/B05yR3YT0) tell guests what each jar holds, and mark which cocoa is dairy-free or spiked. Add a note card that says "Build your own: cocoa, toppings, spoon, sip."
 
-Finish the table with a [tartan wooden serving tray](https://www.amazon.com/dp/B0H794JKWL?tag=creativedi03c-20) to corral the sauces and spoons, and a pack of [gingham cocktail napkins](https://www.amazon.com/dp/B0HFS57MZT?tag=creativedi03c-20) for sticky fingers.
+Finish the table with a [tartan wooden serving tray](https://link.amazon/B0cCjaRDO) to corral the sauces and spoons, and a pack of [gingham cocktail napkins](https://link.amazon/B03IJdB5G) for sticky fingers.
 
 ## The grown-up spiked option
 
@@ -140,18 +120,18 @@ Cocoa powder, chocolate chips and marshmallows are often gluten free, but labels
 
 ## Shop the edit
 
-- [Havawish hot cocoa bar set with glass jars and wooden tier stand](https://www.amazon.com/dp/B0H86DNMVB?tag=creativedi03c-20)
-- [Vesici galvanized 3 tier tray stand](https://www.amazon.com/dp/B0H2F3C6HQ?tag=creativedi03c-20)
-- [Jowwcen set of 6 Christmas glass jars with lids](https://www.amazon.com/dp/B0HDYZT3NY?tag=creativedi03c-20)
-- [Meanplan 1 gallon hot chocolate drink dispenser with wood stand](https://www.amazon.com/dp/B0H9S1587B?tag=creativedi03c-20)
-- [Hushee set of 4 Christmas hot chocolate mugs](https://www.amazon.com/dp/B0H6QCH7KM?tag=creativedi03c-20)
-- [Zulay milk frother wand](https://www.amazon.com/dp/B09D8T11YS?tag=creativedi03c-20)
-- [Ghirardelli double chocolate hot cocoa packets](https://www.amazon.com/dp/B0DD3D68Y8?tag=creativedi03c-20)
-- [Triple slow cooker buffet server](https://www.amazon.com/dp/B0D4YTRZV1?tag=creativedi03c-20)
-- [Mini chalkboard signs with iron stands](https://www.amazon.com/dp/B0BDLNZLQX?tag=creativedi03c-20)
-- [Havawish tartan wooden serving tray with handles](https://www.amazon.com/dp/B0H794JKWL?tag=creativedi03c-20)
-- [Gingham cocktail napkins, 50 pack](https://www.amazon.com/dp/B0HFS57MZT?tag=creativedi03c-20)
+- [Havawish hot cocoa bar set with glass jars and wooden tier stand](https://link.amazon/B0aHp8OZB)
+- [Vesici galvanized 3 tier tray stand](https://link.amazon/B0cgBpBzV)
+- [Jowwcen set of 6 Christmas glass jars with lids](https://link.amazon/B03CmA2AV)
+- [Meanplan 1 gallon hot chocolate drink dispenser with wood stand](https://link.amazon/B0hZKFwDE)
+- [Hushee set of 4 Christmas hot chocolate mugs](https://link.amazon/B002RfwnW)
+- [Zulay milk frother wand](https://link.amazon/B0hZlYHCX)
+- [Ghirardelli double chocolate hot cocoa packets](https://link.amazon/B0fOtzcVS)
+- [Triple slow cooker buffet server](https://link.amazon/B0dPcAfKn)
+- [Mini chalkboard signs with iron stands](https://link.amazon/B05yR3YT0)
+- [Havawish tartan wooden serving tray with handles](https://link.amazon/B0cCjaRDO)
+- [Gingham cocktail napkins, 50 pack](https://link.amazon/B03IJdB5G)
 
-Planning a bigger evening? Pair your cocoa bar with the [Christmas cocktails drink station](https://houseandhabit.blog/posts/christmas-cocktails-drink-station/) for the grown-up crowd, or read our [Christmas party ideas](https://houseandhabit.blog/posts/christmas-party-ideas/) for a complete plan.
+Planning a bigger evening? Pair your cocoa bar with the [Christmas cocktails drink station](/posts/christmas-cocktails-drink-station/) for the grown-up crowd, or read our [Christmas party ideas](/posts/christmas-party-ideas/) for a complete plan.
 
 Prices change often, so check the current price on Amazon before you buy.
